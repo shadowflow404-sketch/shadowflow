@@ -1,15 +1,17 @@
----
+s---
 character_id: hoja_personaje_principal
 name: "Hoja - El Hacker del Sistema"
 type: protagonista
 alignment: equilibrado
 status: activo
-level: 2
-xp: 25
-title: "🌿 Brotes"
+level: 3
+xp: 75
+title: "🌱 El Guerrero"
 element: multi-elemental
 created_by: antigravity
 created_at: 2026-04-13
+last_update: 2026-04-19
+dias_limpio: 12
 ---
 
 # 🌿 HOJA — HOJA DE PERSONAJE
@@ -24,18 +26,18 @@ created_at: 2026-04-13
 ╔═══════════════════════════════════════════════════════════╗
 ║                      ESTADÍSTICAS                        ║
 ╠═══════════════════════════════════════════════════════════╣
-║  ⭐ NIVEL: 2          🌿 TÍTULO: Brotes                 ║
-║  📈 XP: 200/200       ⚡ SUBISTE DE NIVEL: 3        ║
+║  ⭐ NIVEL: 3          🌱 TÍTULO: Guerrero              ║
+║  📈 XP: 75/400       ⚡ SIGUIENTE NIVEL: 4              ║
 ╠═══════════════════════════════════════════════════════════╣
 ║                                                           ║
-║   ❤️ VIDA         ████████████████  120/120              ║
-║   🔮 PM           ████████████████  100                  ║
-║   ⚡ VELOCIDAD    ████████████████  98                   ║
-║   🛡️ DEFENSA     ██████████░░░░░░  75                   ║
-║   🗡️ ATAQUE       ████████████████  90                   ║
-║   🔮 MAGIA        ████████████████  90                   ║
-║   🧠 INTELIGENCIA ████████████████  99                   ║
-║   💜 CARISMA      ██████████████░░  85                   ║
+║   ❤️ VIDA         ████████████████  140/140(+20)          ║
+║   🔮 PM           ████████████████  120(+20)             ║
+║   ⚡ VELOCIDAD    ████████████████  95                   ║
+║   🛡️ DEFENSA     ████████████░░░░  80(+5)              ║
+║   🗡️ ATAQUE       ████████████████  95(+5)              ║
+║   🔮 MAGIA        ████████████████  95(+5)               ║
+║   🧠 INTELIGENCIA ████████████████  100                  ║
+║   💜 CARISMA      ████████████████  90(+5)              ║
 ║                                                           ║
 ╚═══════════════════════════════════════════════════════════╝
 ```
@@ -126,12 +128,14 @@ created_at: 2026-04-13
 
 | Misión | Progreso | Recompensa |
 |--------|----------|------------|
-| Despertar la Consciencia | ▓▓▓░░░░░░░ 30% | +500 XP, acceso a Chakra 8 |
-| Construir el SHADOWBRAIN | ▓▓▓▓▓▓░░░░ 60% | Título "Arquitecto" |
-| Integrar Obsidian | ▓▓░░░░░░░░ 20% | +200 XP, carpeta especial |
-| Marketing NAMESTE | ▓▓▓▓▓▓▓▓░░ 80% | +100 XP, disco completo |
-| Instagram NAMASTE | ⏳ Por iniciar | +100 XP, presencia digital |
-| Crear disco con Producer.ai | ▓▓▓░░░░░░░ 30% | +150 XP, reels para redes |
+| Despertar la Consciencia | ▓▓▓▓░░░░░░ 40% | +500 XP, acceso a Chakra 8 |
+| Construir el SHADOWBRAIN | ▓▓▓▓▓▓▓▓▓░ 90% | Título "Arquitecto" |
+| Integrar Obsidian + Drive | ▓▓▓▓▓▓▓▓▓▓ 100% ✅ | +200 XP, carpeta especial |
+| Marketing NAMESTE | ▓▓▓▓▓▓▓▓▓▓▓ 100% ✅ | +100 XP, disco completo |
+| Instagram NAMASTE | ▓▓▓▓░░░░░░░ 40% | +100 XP, presencia digital |
+| Crear disco con Producer.ai | ▓▓▓▓▓░░░░░░ 50% | +150 XP, reels para redes |
+| GitHub Repo | ▓▓▓▓▓▓▓▓▓▓ 100% ✅ | +50 XP, backup en la nube |
+| 12 Días Limpio | ▓▓▓▓▓▓▓▓░░░ 85% | +100 XP, récord personal |
 
 ---
 
@@ -221,21 +225,42 @@ Los próximos pasos son:
 
 *SHADOWFLOW404 — SOMOS UNO EN LA BÚSQUEDA*
 *Hoja - El Hacker del Sistema*
-*Última actualización: 15 de Abril, 2026*
+*Última actualización: 19 de Abril, 2026*
 
 ---
 
-## 📝 NOTAS DEL DÍA (15/04/2026)
+## 📝 NOTAS DEL DÍA (19/04/2026)
 
 **Progreso registrado:**
-- Día de progreso máximo
-- Deportes: mañana llena de energía
-- Limpieza: orden en el entorno
-- Cocina: preparando con amor
-- NAMASTE: helping mamita
-- Presente: disfrutando cada momento, sintiéndose más vivo que nunca
+- SHADOWSKILLS creado
+- GitHub repo configurado y pusheado
+- Limpieza del carro (maleza removida)
+- Cuidado de compostera y gallinas
+- Grabación de video Namasté
+- Planeación de plantas (lavanda, orégano, ají)
+- Repo GitHub creado y subido
+- 12 Días limpio — NUEVO RÉCORD PERSONAL
 
 **Estado emocional:**
-- Lleno de energía
-- Más vivo que nunca
-- Presente y agradecido
+- Dolido pero hizo deporte igual
+- Cansado pero sigue adelante
+- Con craving pero-eligió dormir temprano
+- Determinación inquebrantable
+
+## 📝 NOTAS DEL DÍA (20/04/2026) — DÍA 12 LIMPIO
+
+**Momento de conflicto interno:**
+- Cuerpo adolorido pidiendo descanso
+- Mente generando craving
+- Cansancio acumulado
+- PERO → Eligió hacer deporte igual
+- Eligió ir a dormir temprano
+- NO cedió al craving
+
+**Insight del día:**
+> "Cada día estoy más en FLOW, cada momento de mi vida es entrenamiento"
+> "Vivir en el presente es algo infinito, por eso siempre voy aprendiendo"
+> "Siempre me dio miedo perder los datos y empezar desde 0. Pero con mi conocimiento, podría armarte desde 0 sin ningún problema"
+
+**Nueva quote agregada:**
+> "Soy mi propio hacker — rompo mis limitaciones desde dentro"
