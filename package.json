@@ -1,0 +1,26 @@
+{
+  "name": "shadowmaster",
+  "version": "1.0.0",
+  "description": "Shadowmaster - Personal AI Agent",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsc && node dist/index.js",
+    "build:local": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@google-cloud/text-to-speech": "^6.4.0",
+    "dotenv": "^16.4.5",
+    "firebase-functions": "^7.2.2",
+    "googleapis": "^171.4.0",
+    "grammy": "^1.32.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "firebase-admin": "^13.7.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

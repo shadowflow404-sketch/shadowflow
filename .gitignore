@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (PROTEGE TUS KEYS)
+.env
+.env.local
+.env.*.local
+
+# Google Service Account (CONTIENE KEYS PRIVADAS)
+*service-account*.json
+shadowmaster-service-account.json
+
+# Firebase
+.firebase/
+firebase-debug.log*
+fir-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Memory/database files
+*.db
+*.sqlite
+memory.db
+
+# Compiled files
+*.js.map
+
+# Local development
+.local/
